@@ -26,7 +26,7 @@ The ball will start moving after 2 seconds. It will automatically reset when som
 
 ## Project Link
 
-- https://github.com/KiranWoodVFS/Create-A-Weapon
+- https://github.com/KiranWoodVFS/Simple-Pong-Game
 
 ## Extra things to improve
 
