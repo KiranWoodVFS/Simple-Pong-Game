@@ -5,6 +5,7 @@ using UnityEngine.SceneManagement;
 public class LoseGame : MonoBehaviour
 {
     string _ballTag = "Ball";
+    public int TitleSceneIndex = 0;
     
     private void OnTriggerEnter(Collider other)
     {
@@ -15,9 +16,9 @@ public class LoseGame : MonoBehaviour
         }
     }
 
-    // Resets level
+    // Leaves back to starting screen
     private void LostGame()
     {
-        SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+        SceneManager.LoadScene(TitleSceneIndex);
     }
 }
